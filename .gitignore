@@ -1,0 +1,14 @@
+# Virtual environment
+Lib/
+Scripts/
+venv/
+backup/
+share/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Credentials
+client_secret.json
+token.pickle
